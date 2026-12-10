@@ -1,0 +1,6 @@
+{
+    "cmake.sourceDirectory": "/home/chewison/Documentos/Universidad/Erasmus/SOTR/ProyectoFinal/Code/SOTR-Project/Projeto_SOTR/Projeto_SOTR",
+    "nrf-connect.applications": [
+        "${workspaceFolder}/Projeto_SOTR/"
+    ]
+}
